@@ -1,5 +1,10 @@
 # Energy Batch Trader
 
+> **RETIRED 2026-12-23** (Willie). The "EOD paper trade" GitHub Actions workflow is disabled
+> (`gh workflow enable "EOD paper trade" -R godot107/energy-batch-trader` to restore). No edge
+> (20y +6.6%/yr vs SPY +11.2%); study 001 (EIA drift) not pursued. Paper positions were left as
+> they were in the Alpaca paper account. The repo stays public as a portfolio piece.
+
 EOD energy trading pipeline (USO/XLE). Strategy logic is decoupled from any
 orchestrator; execution targets Robinhood's **official Agentic Trading MCP**.
 
